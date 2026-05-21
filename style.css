@@ -1,0 +1,28 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 485px;
+  height: 485px;
+  display: flex;
+  flex-wrap: wrap;
+  border: 2px solid black;
+}
+
+.square-div {
+  width: 30px;
+  height: 30px;
+  border: 1px solid black;
+  flex-grow: 1;
+  cursor: crosshair;
+  transition: color 0.3s ease-in-out;
+}
